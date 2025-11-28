@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Painel Admin — Biblioteca</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="main-header">
+    <div class="logo">MyLibrary</div>
+    <a href="index.html" class="btn">Ver site</a>
+  </header>
+
+  <main class="admin">
+    <h1>Painel Administrativo</h1>
+
+    <form id="upload-form">
+      <label>Título<input id="title" required /></label>
+      <label>Descrição<textarea id="desc"></textarea></label>
+      <label>Categoria<input id="cat" /></label>
+      <label>Data de upload<input id="date" type="date" /></label>
+      <label>URL do vídeo (ex: assets/videos/sample.mp4)<input id="videoUrl" /></label>
+      <label>URL da thumbnail (ex: assets/thumbnails/sample.jpg)<input id="thumbUrl" /></label>
+      <button class="btn" type="submit">Salvar</button>
+    </form>
+
+    <section id="items"></section>
+    <p class="note">Este painel altera apenas o arquivo local database.json quando usado com um backend real (ou Firebase) conecte admin.js a ele.</p>
+  </main>
+
+  <script src="database.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

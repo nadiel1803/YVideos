@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title id="page-title">Vídeo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="main-header">
+    <div class="logo">MyLibrary</div>
+    <a href="index.html" class="btn">Home</a>
+  </header>
+
+  <main class="video-page">
+    <div class="video-player" id="player-wrap">
+      <!-- player.js will inject the <video> element -->
+    </div>
+
+    <aside class="video-info">
+      <h2 id="title"></h2>
+      <p id="desc"></p>
+      <p><strong>Categoria:</strong> <span id="category"></span></p>
+      <p><strong>Upload:</strong> <span id="date"></span></p>
+    </aside>
+
+    <section id="related" class="lists related"></section>
+  </main>
+
+  <script src="database.js"></script>
+  <script src="player.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

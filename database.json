@@ -1,0 +1,22 @@
+{
+  "videos": [
+    {
+      "id": "vid-001",
+      "title": "Sample Video — Aula Demo",
+      "description": "Um vídeo de exemplo. Substitua pelo seu próprio arquivo mp4 em assets/videos/",
+      "category": "Educação",
+      "uploadDate": "2025-07-01",
+      "videoUrl": "assets/videos/sample.mp4",
+      "thumb": "assets/thumbnails/sample.jpg"
+    },
+    {
+      "id": "vid-002",
+      "title": "Evento — Palestra",
+      "description": "Palestra gravada como exemplo.",
+      "category": "Eventos",
+      "uploadDate": "2025-08-05",
+      "videoUrl": "assets/videos/sample2.mp4",
+      "thumb": "assets/thumbnails/sample2.jpg"
+    }
+  ]
+}

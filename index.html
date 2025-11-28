@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Biblioteca de Vídeos — Clone Netflix</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="main-header">
+    <div class="logo">MyLibrary</div>
+    <input id="search" placeholder="Pesquisar títulos, descrições..." />
+    <nav class="categories" id="categories"></nav>
+  </header>
+
+  <main>
+    <section id="banner" class="banner">
+      <div class="banner-info">
+        <h1 id="banner-title">Título em destaque</h1>
+        <p id="banner-desc">Descrição do vídeo em destaque</p>
+        <a id="watch-btn" class="btn" href="#">Assistir</a>
+      </div>
+    </section>
+
+    <section id="lists" class="lists"></section>
+  </main>
+
+  <footer class="main-footer">
+    Biblioteca de Vídeos — Exemplo
+  </footer>
+
+  <script src="database.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
